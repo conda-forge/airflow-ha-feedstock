@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: airflow-ha
-  version: "1.6.8"
+  version: "1.6.9"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/6e/19/f14e90bad46ae2b425eee92e88be124842026949049acba9dc878fb4ae3c/airflow_ha-${{ version }}.tar.gz
-  sha256: 53bd327213b7a59130064b8396cd7fdd529e95eb1c1a6ed5fa39353ec88b19c4
+  url: https://files.pythonhosted.org/packages/f6/ed/aabd98db5d511978cb255bf17bd6acd50d811445ea5e62370f42f5820c86/airflow_ha-${{ version }}.tar.gz
+  sha256: b2479b3d21cdc27c86f66c56c660bf61adffbb235323c4e753ee23030b4b07ea
 
 build:
   number: 0
