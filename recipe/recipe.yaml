@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: airflow-ha
-  version: "1.6.9"
+  version: "1.7.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/f6/ed/aabd98db5d511978cb255bf17bd6acd50d811445ea5e62370f42f5820c86/airflow_ha-${{ version }}.tar.gz
-  sha256: b2479b3d21cdc27c86f66c56c660bf61adffbb235323c4e753ee23030b4b07ea
+  url: https://files.pythonhosted.org/packages/9b/78/1fd4ee3248bd1fb7998ea50a2ba8702018cb860953f970707e054cdca609/airflow_ha-${{ version }}.tar.gz
+  sha256: af83fa115d7b8140af4a260ffaef6d5720e30d09f92f6c7ed3da04def785d02b
 
 build:
   number: 0
@@ -25,7 +25,7 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
-    - airflow-pydantic >=1.6,<1.9
+    - airflow-pydantic >=1.8,<1.9
 
 tests:
   - python:
