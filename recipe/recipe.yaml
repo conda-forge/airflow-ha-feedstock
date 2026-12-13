@@ -25,7 +25,7 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
-    - airflow-pydantic >=1.6,<1.9
+    - airflow-pydantic >=1.8,<1.9
 
 tests:
   - python:
